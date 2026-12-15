@@ -1,0 +1,1 @@
+guncellemeyi visual studiodan yapamadım
